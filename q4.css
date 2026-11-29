@@ -1,0 +1,28 @@
+
+body {
+    background-color: lightyellow;
+}
+
+h1 {
+    color: blue;
+    font-size: 36px;
+    font-family: Arial;
+}
+
+p {
+    color: green;
+    font-size: 20px;
+    font-family: Georgia;
+}
+
+h2 {
+    color: red;
+    font-size: 25px;
+}
+
+ul {
+    background-color: lightblue;
+    color: darkblue;
+    font-size: 18px;
+    padding: 25px;
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positioning</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            padding: 20px;
+            text-align: center;
+
+            position: fixed;
+            top: 0;
+            width: 100%;
+        }
+
+        main {
+            margin-top: 100px;
+        }
+
+        .section1 {
+            background-color: lightblue;
+            height: 300px;
+            padding: 20px;
+
+            position: relative;
+        }
+
+        .inner-box {
+            background-color: orange;
+            padding: 20px;
+
+            position: absolute;
+            top: 100px;
+            right: 30px;
+        }
+
+        .section2 {
+            background-color: lightgreen;
+            padding: 20px;
+            height: 300px;
+
+            position: sticky;
+            top: 100px;
+        }
+
+        .section3 {
+            background-color: lightpink;
+            padding: 20px;
+            height: 300px;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            padding: 20px;
+            text-align: center;
+
+            position: static;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>CSS Positioning Example</h1>
+    </header>
+
+    <main>
+
+        <section class="section1">
+            <h2>First Section - Relative Position</h2>
+
+            <p>This section uses relative positioning.</p>
+
+            <div class="inner-box">
+                Absolute Positioned Box
+            </div>
+        </section>
+
+        <section class="section2">
+            <h2>Second Section - Sticky Position</h2>
+
+            <p>This section uses sticky positioning.</p>
+            <p>Scroll down to observe the sticky effect.</p>
+        </section>
+
+        <section class="section3">
+            <h2>Third Section</h2>
+
+            <p>This is another section of the webpage.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Copyright 2026. All Rights Reserved.</p>
+    </footer>
+
+
+</body>
+
+</html>
